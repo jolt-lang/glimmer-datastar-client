@@ -20,8 +20,8 @@
                                 :git/sha "6e9f97ff1ba77bf0414fb7025c848523349ca03e"}
                                jolt-lang/glimmer-datastar
                                {:git/url "https://github.com/jolt-lang/glimmer-datastar"
-                                :git/tag "v0.1.14"
-                                :git/sha "3dd31e1d44dab013efe30466ccb456d7bd09c25d"}}
+                                :git/tag "v0.1.15"
+                                :git/sha "d81660bf4124f06dfd1477a68dc4b983f8b9fc34"}}
                   :main-opts ["-m" "jolt.datastar.client.test-runner"]}
 
            ;; examples/: a JSON server and its thin client on GTK or the terminal
@@ -32,16 +32,16 @@
                                     :git/sha "6e9f97ff1ba77bf0414fb7025c848523349ca03e"}
                                    jolt-lang/glimmer-datastar
                                    {:git/url "https://github.com/jolt-lang/glimmer-datastar"
-                                    :git/tag "v0.1.14"
-                                    :git/sha "3dd31e1d44dab013efe30466ccb456d7bd09c25d"}
+                                    :git/tag "v0.1.15"
+                                    :git/sha "d81660bf4124f06dfd1477a68dc4b983f8b9fc34"}
                                    jolt-lang/glimmer-gtk
                                    {:git/url "https://github.com/jolt-lang/glimmer-gtk"
                                     :git/tag "v0.2.2"
                                     :git/sha "3d46afcd1f0c50d26483dd8e20f76cb3433602a6"}
                                    jolt-lang/glimmer-tui
                                    {:git/url "https://github.com/jolt-lang/glimmer-tui"
-                                    :git/tag "v0.3.2"
-                                    :git/sha "a4a2623ecdfb997ddb22c215484b019d08f9ee52"}}}}
+                                    :git/tag "v0.3.3"
+                                    :git/sha "d47b6acd884c9b407df5c4bda66db3b0e62d9db0"}}}}
 
  :tasks {test "jolt -M:test"
          json-server "jolt -M:examples -m json-counter.server"
