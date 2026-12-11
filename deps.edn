@@ -4,8 +4,8 @@
  ;; backend seam). Which toolkit draws is up to the app: it requires a backend
  ;; (glimmer-gtk.core, glimmer-tui.core, ...) and the client renders through it.
  :deps {jolt-lang/glimmer {:git/url "https://github.com/jolt-lang/glimmer"
-                           :git/tag "v0.2.1"
-                           :git/sha "a61f5ef71f56033c7a6765f400a5978ee76b7b6b"}
+                           :git/tag "v0.2.2"
+                           :git/sha "3fd4035693da0547d44780f719c998671e44a7bf"}
         ;; jolt.http.sse, the default transport
         jolt-lang/http-client {:git/url "https://github.com/jolt-lang/http-client"
                                :git/tag "v0.1.13"
@@ -20,8 +20,8 @@
                                 :git/sha "6e9f97ff1ba77bf0414fb7025c848523349ca03e"}
                                jolt-lang/glimmer-datastar
                                {:git/url "https://github.com/jolt-lang/glimmer-datastar"
-                                :git/tag "v0.1.16"
-                                :git/sha "18379408c5d3b255ea73ae6d9eaab8f370937de3"}}
+                                :git/tag "v0.1.17"
+                                :git/sha "184cc0950e8f144d96a60007021aea155d2c1cf3"}}
                   :main-opts ["-m" "jolt.datastar.client.test-runner"]}
 
            ;; examples/: a JSON server and its thin client on GTK or the terminal
@@ -32,16 +32,16 @@
                                     :git/sha "6e9f97ff1ba77bf0414fb7025c848523349ca03e"}
                                    jolt-lang/glimmer-datastar
                                    {:git/url "https://github.com/jolt-lang/glimmer-datastar"
-                                    :git/tag "v0.1.16"
-                                    :git/sha "18379408c5d3b255ea73ae6d9eaab8f370937de3"}
+                                    :git/tag "v0.1.17"
+                                    :git/sha "184cc0950e8f144d96a60007021aea155d2c1cf3"}
                                    jolt-lang/glimmer-gtk
                                    {:git/url "https://github.com/jolt-lang/glimmer-gtk"
-                                    :git/tag "v0.2.2"
-                                    :git/sha "3d46afcd1f0c50d26483dd8e20f76cb3433602a6"}
+                                    :git/tag "v0.2.3"
+                                    :git/sha "b8fe1f4f68f855e5c811cd883582fbce62e30fd4"}
                                    jolt-lang/glimmer-tui
                                    {:git/url "https://github.com/jolt-lang/glimmer-tui"
-                                    :git/tag "v0.3.3"
-                                    :git/sha "d47b6acd884c9b407df5c4bda66db3b0e62d9db0"}}}}
+                                    :git/tag "v0.3.4"
+                                    :git/sha "31376513cfb740d8bae0b80512fd869103c6aa0f"}}}}
 
  :tasks {test "jolt -M:test"
          json-server "jolt -M:examples -m json-counter.server"
