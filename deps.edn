@@ -20,8 +20,8 @@
                                 :git/sha "f284f7a98ea7cb9ee9728bdb3e5022f329be4dcd"}
                                jolt-lang/glimmer-datastar
                                {:git/url "https://github.com/jolt-lang/glimmer-datastar"
-                                :git/tag "v0.1.20"
-                                :git/sha "f2e65247e5961e2e773375eb84bcf9311e28ad75"}}
+                                :git/tag "v0.1.21"
+                                :git/sha "fc1f22a93e219d32aef301cd340af0c147ca5be7"}}
                   :main-opts ["-m" "jolt.datastar.client.test-runner"]}
 
            ;; examples/: a JSON server and its thin client on GTK or the terminal
@@ -32,8 +32,8 @@
                                     :git/sha "f284f7a98ea7cb9ee9728bdb3e5022f329be4dcd"}
                                    jolt-lang/glimmer-datastar
                                    {:git/url "https://github.com/jolt-lang/glimmer-datastar"
-                                    :git/tag "v0.1.20"
-                                    :git/sha "f2e65247e5961e2e773375eb84bcf9311e28ad75"}
+                                    :git/tag "v0.1.21"
+                                    :git/sha "fc1f22a93e219d32aef301cd340af0c147ca5be7"}
                                    jolt-lang/glimmer-gtk
                                    {:git/url "https://github.com/jolt-lang/glimmer-gtk"
                                     :git/tag "v0.2.4"
