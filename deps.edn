@@ -8,8 +8,8 @@
                            :git/sha "ac80cf5ba3a08a6bfbe0d459a843a55ed7b2b025"}
         ;; jolt.http.sse, the default transport
         jolt-lang/http-client {:git/url "https://github.com/jolt-lang/http-client"
-                               :git/tag "v0.1.14"
-                               :git/sha "20b5d25c265094f380f31c32f8d69c742fe5cc46"}}
+                               :git/tag "v0.1.15"
+                               :git/sha "8c87f258153581d0e98bf556b0b2e091eae0339e"}}
 
  :aliases {:test {:extra-paths ["test" "examples"]
                   ;; real servers for the end-to-end tests: ring-chez for SSE,
